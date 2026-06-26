@@ -1,7 +1,7 @@
 "use client";
 import Link from "next/link";
 import Image from "next/image";
-import { Mail, ArrowRight } from "lucide-react";
+import { Mail, ArrowRight, Phone, MapPin } from "lucide-react";
 import { services } from "@/data/servicesData";
 
 export default function Footer() {
@@ -69,11 +69,21 @@ export default function Footer() {
         </div>
 
         {/* Horizontal Contact & Support Bar */}
-        <div className="pt-10 pb-8 border-t border-white/5 flex flex-col lg:flex-row justify-between items-start lg:items-center gap-8">
-          <div className="flex flex-col md:flex-row gap-6 md:gap-10 text-white/40 text-sm">
+        <div className="pt-10 pb-8 border-t border-white/5 flex flex-col xl:flex-row justify-between items-start xl:items-center gap-8">
+          <div className="flex flex-col md:flex-row flex-wrap gap-6 md:gap-8 text-white/40 text-sm">
             <div className="flex items-center gap-3">
               <Mail size={16} className="text-primary shrink-0" />
-              <span>info@tatabuild.com.au</span>
+              <a href="mailto:tatabuild26@gmail.com" className="hover:text-primary transition-colors">tatabuild26@gmail.com</a>
+            </div>
+            <div className="flex items-center gap-3">
+              <Phone size={16} className="text-primary shrink-0" />
+              <a href="tel:0410868133" className="hover:text-primary transition-colors">0410868133</a>
+            </div>
+            <div className="flex items-center gap-3">
+              <MapPin size={16} className="text-primary shrink-0" />
+              <a href="https://www.google.com/maps/search/?api=1&query=unit+5,+9+Station+street+W,+Parramatta+NSW-2150" target="_blank" rel="noopener noreferrer" className="hover:text-primary transition-colors">
+                Unit 5, 9 Station street W, Parramatta NSW-2150
+              </a>
             </div>
           </div>
           

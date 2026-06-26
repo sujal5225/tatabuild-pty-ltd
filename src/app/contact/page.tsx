@@ -3,17 +3,33 @@ import Navbar from "@/components/Navbar";
 import SmoothScroll from "@/components/SmoothScroll";
 import Footer from "@/components/Footer";
 import { motion } from "framer-motion";
-import { Mail, ArrowRight } from "lucide-react";
+import { Mail, ArrowRight, Phone, MapPin } from "lucide-react";
 import Image from "next/image";
 
 const contactDetails = [
   {
+    title: "Call Us",
+    detail: "0410868133",
+    icon: Phone,
+    description: "Speak directly with our team for immediate assistance or questions.",
+    action: "Call Now",
+    link: "tel:0410868133"
+  },
+  {
     title: "Email Us",
-    detail: "info@tatabuild.com.au",
+    detail: "tatabuild26@gmail.com",
     icon: Mail,
     description: "Send us your plans or general inquiries for a detailed response.",
     action: "Send Email",
-    link: "mailto:info@tatabuild.com.au"
+    link: "mailto:tatabuild26@gmail.com"
+  },
+  {
+    title: "Visit Us",
+    detail: "Unit 5, 9 Station Street W, Parramatta NSW 2150",
+    icon: MapPin,
+    description: "Visit our office for face-to-face consultations.",
+    action: "Get Directions",
+    link: "https://www.google.com/maps/search/?api=1&query=unit+5,+9+Station+street+W,+Parramatta+NSW-2150"
   }
 ];
 
@@ -55,7 +71,7 @@ export default function ContactPage() {
         {/* Contact Cards Section */}
         <section className="pb-32 -mt-10 relative z-20">
           <div className="container mx-auto px-6">
-            <div className="max-w-md mx-auto">
+            <div className="grid md:grid-cols-3 gap-8 max-w-6xl mx-auto">
               {contactDetails.map((item, index) => (
                 <motion.div
                   key={index}
