@@ -13,9 +13,9 @@ function cn(...inputs: ClassValue[]) {
 }
 
 export const metadata: Metadata = {
-  title: "Tata Build Pty Ltd | Excellence in Australian Construction",
-  description: "Tata Build Pty Ltd delivers high-quality residential and commercial construction services across Australia with a commitment to craftsmanship, safety, and client satisfaction.",
-  keywords: "Construction Australia, Residential Builder, Commercial Construction, Renovations, Project Management, Tata Build",
+  title: "Infinity Import Export | Global Freight & Logistics Solutions",
+  description: "Infinity Import Export delivers high-quality global freight forwarding, customs clearance, and supply chain logistics services across Australia and worldwide.",
+  keywords: "Import Export Australia, Freight Forwarding, Customs Brokerage, International Logistics, Supply Chain Solutions, Infinity Import Export",
   icons: {
     icon: "/logo/favicon.ico",
   },

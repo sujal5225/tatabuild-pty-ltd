@@ -3,7 +3,7 @@ import Navbar from "@/components/Navbar";
 import SmoothScroll from "@/components/SmoothScroll";
 import Footer from "@/components/Footer";
 import { motion } from "framer-motion";
-import { ArrowLeft, MapPin, Calendar, User, ChevronRight, Target, ShieldCheck, Zap } from "lucide-react";
+import { ArrowLeft, User, ChevronRight, Target, ShieldCheck } from "lucide-react";
 import Link from "next/link";
 import Image from "next/image";
 
@@ -153,41 +153,7 @@ export default function ClientContent({ project }: { project: any }) {
                   </div>
                 </div>
 
-                {/* Section: Final Outcome */}
-                <motion.div
-                  initial={{ opacity: 0, y: 20 }}
-                  whileInView={{ opacity: 1, y: 0 }}
-                  viewport={{ once: true }}
-                  className="bg-white/5 p-12 rounded-[3rem] border border-white/10"
-                >
-                  <div className="flex items-center gap-4 mb-8">
-                    <div className="p-3 bg-primary rounded-2xl">
-                      <Zap className="text-secondary" size={24} />
-                    </div>
-                    <h3 className="text-3xl font-black text-white">The Outcome</h3>
-                  </div>
-                  <p className="text-white/70 text-xl leading-relaxed mb-8 italic font-medium">
-                    "The completion of {project.title} marks a significant milestone in our portfolio, demonstrating our capacity to deliver complex {project.category.toLowerCase()} projects with uncompromising quality and architectural integrity."
-                  </p>
-                  <div className="grid grid-cols-2 md:grid-cols-4 gap-8 pt-8 border-t border-white/10">
-                    <div>
-                      <p className="text-primary font-black text-3xl mb-1">100%</p>
-                      <p className="text-white/40 text-xs uppercase tracking-widest font-bold">Compliant</p>
-                    </div>
-                    <div>
-                      <p className="text-primary font-black text-3xl mb-1">{project.year}</p>
-                      <p className="text-white/40 text-xs uppercase tracking-widest font-bold">Delivered</p>
-                    </div>
-                    <div>
-                      <p className="text-primary font-black text-3xl mb-1">On-Time</p>
-                      <p className="text-white/40 text-xs uppercase tracking-widest font-bold">Schedule</p>
-                    </div>
-                    <div>
-                      <p className="text-primary font-black text-3xl mb-1">Premium</p>
-                      <p className="text-white/40 text-xs uppercase tracking-widest font-bold">Finishes</p>
-                    </div>
-                  </div>
-                </motion.div>
+
 
               </div>
 
@@ -212,25 +178,9 @@ export default function ClientContent({ project }: { project: any }) {
                         </div>
                       </div>
 
-                      <div className="flex items-start gap-5">
-                        <div className="p-3 bg-white/5 rounded-xl">
-                          <MapPin className="text-primary" size={20} />
-                        </div>
-                        <div>
-                          <p className="text-white/30 text-[10px] uppercase font-black tracking-widest mb-1">Location</p>
-                          <p className="text-white font-bold">{project.location}</p>
-                        </div>
-                      </div>
 
-                      <div className="flex items-start gap-5">
-                        <div className="p-3 bg-white/5 rounded-xl">
-                          <Calendar className="text-primary" size={20} />
-                        </div>
-                        <div>
-                          <p className="text-white/30 text-[10px] uppercase font-black tracking-widest mb-1">Completion</p>
-                          <p className="text-white font-bold">{project.year}</p>
-                        </div>
-                      </div>
+
+
 
                       <div className="pt-8 mt-8 border-t border-white/5">
                         <p className="text-white/30 text-[10px] uppercase font-black tracking-widest mb-6">Expertise Applied</p>

@@ -6,7 +6,7 @@ import { projects } from "@/data/projects";
 import { motion } from "framer-motion";
 import Image from "next/image";
 import Link from "next/link";
-import { MapPin, Tag } from "lucide-react";
+import { Tag } from "lucide-react";
 
 export default function PortfolioPage() {
   return (
@@ -69,10 +69,6 @@ export default function PortfolioPage() {
                         {project.category}
                       </span>
                       <h3 className="text-2xl font-outfit font-bold text-white mb-2">{project.title}</h3>
-                      <p className="text-white/60 flex items-center gap-2 font-medium">
-                        <MapPin size={16} className="text-primary" />
-                        {project.location}
-                      </p>
                     </div>
                   </motion.div>
                 </Link>

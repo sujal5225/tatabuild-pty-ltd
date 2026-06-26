@@ -29,7 +29,7 @@ export default function BlogCard({ blog, index }: BlogCardProps) {
           />
         ) : (
           <div className="w-full h-full bg-primary/10 flex items-center justify-center group-hover:bg-primary/20 transition-colors">
-            <span className="text-primary/40 font-black text-2xl uppercase tracking-widest">Tata Build Blog</span>
+            <span className="text-primary/40 font-black text-2xl uppercase tracking-widest">Infinity Blog</span>
           </div>
         )}
         <div className="absolute top-6 left-6">

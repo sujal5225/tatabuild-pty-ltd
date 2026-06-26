@@ -1,7 +1,7 @@
 "use client";
 import Link from "next/link";
 import Image from "next/image";
-import { HardHat, Mail, Phone, MapPin, ArrowRight } from "lucide-react";
+import { Mail, ArrowRight } from "lucide-react";
 import { services } from "@/data/servicesData";
 
 export default function Footer() {
@@ -18,7 +18,7 @@ export default function Footer() {
                 width={160}
                 height={70}
                 priority
-                className="w-[150px] h-auto object-contain"
+                className="w-auto h-auto object-contain"
               />
             </Link>
             <p className="text-white/50 leading-relaxed text-sm">
@@ -73,15 +73,7 @@ export default function Footer() {
           <div className="flex flex-col md:flex-row gap-6 md:gap-10 text-white/40 text-sm">
             <div className="flex items-center gap-3">
               <Mail size={16} className="text-primary shrink-0" />
-              <span>tatabuild26@gmail.com</span>
-            </div>
-            <div className="flex items-center gap-3">
-              <Phone size={16} className="text-primary shrink-0" />
-              <span>0410868133</span>
-            </div>
-            <div className="flex items-center gap-3">
-              <MapPin size={16} className="text-primary shrink-0" />
-              <span>Unit 5, 9 Station Street W, Parramatta NSW-2150</span>
+              <span>info@tatabuild.com.au</span>
             </div>
           </div>
           
